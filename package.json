@@ -1,0 +1,12 @@
+{
+  "name": "tarball-inspector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Ethan Bishop",
+  "description": "List tar archive entries and duplicate paths.",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
